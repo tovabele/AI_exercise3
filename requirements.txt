@@ -1,1 +1,5 @@
 keras-nightly
+numpy
+scikit-learn
+matplotlib
+tensorflow
